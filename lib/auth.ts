@@ -15,6 +15,7 @@ export const auth = betterAuth({
 			maxAge: 60 * 5, // 5 minutes
 		}
 	},
+	// rate limiter - 
 	plugins: [
 		nextCookies() // make sure how to set cookies in next.js ()
 	],

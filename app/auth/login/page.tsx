@@ -6,7 +6,7 @@ import SignUpTab from './_components/sing-up-tab'
 export default function LoginPage() {
   return (
     <>
-      <Tabs defaultValue='sing-in' className='mx-auto w-full my-6 px-4'>
+      <Tabs defaultValue='signin' className='mx-auto w-full my-6 px-4'>
         <TabsList>
           <TabsTrigger value='signin'>Sign In</TabsTrigger>
           <TabsTrigger value='signup'>Sign Up</TabsTrigger>
