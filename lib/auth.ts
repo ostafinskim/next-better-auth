@@ -15,7 +15,20 @@ export const auth = betterAuth({
 			maxAge: 60 * 5, // 5 minutes
 		}
 	},
-	// rate limiter - 
+	/*
+		? rate limiter - this is with arcjet in [...all]/route.ts 
+	*/ 
+	// social providers
+	socialProviders: {
+		github: {
+			clientId: process.env.GITHUB_CLIENT_ID!,
+			clientSecret: process.env.GITHUB_CLIENT_SECRET!
+		},
+		google: {
+			clientId: process.env.GOOGLE_CLIENT_ID!,
+			clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
+		}
+	},
 	plugins: [
 		nextCookies() // make sure how to set cookies in next.js ()
 	],
